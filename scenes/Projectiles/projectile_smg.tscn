@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://jdxxn1b6fius"]
+
+[ext_resource type="PackedScene" uid="uid://drklmygn6o7tn" path="res://scenes/Projectiles/projectile_pistol.tscn" id="1_madmk"]
+[ext_resource type="Texture2D" uid="uid://bf4yrlp8dofx1" path="res://assets/sprites/Projectiles/Projectile_5.png" id="2_yfbgy"]
+
+[node name="ProjectileSMG" node_paths=PackedStringArray("hitbox") instance=ExtResource("1_madmk")]
+hitbox = NodePath("HitboxComponent")
+
+[node name="Sprite2D" parent="." index="0"]
+texture = ExtResource("2_yfbgy")

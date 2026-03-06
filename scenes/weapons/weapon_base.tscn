@@ -1,0 +1,41 @@
+[gd_scene load_steps=6 format=3 uid="uid://ce1tkjy826jkd"]
+
+[ext_resource type="Script" uid="uid://jgcwdnw0j3td" path="res://scenes/weapons/weapon.gd" id="1_v4xn6"]
+[ext_resource type="Shader" uid="uid://cxmfa2mmvn3lr" path="res://shaders/outline.gdshader" id="2_uvw4m"]
+[ext_resource type="Texture2D" uid="uid://duqh85poxmumg" path="res://assets/sprites/Weapons/Range/WeaponRevolver.png" id="3_omet7"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_omet7"]
+resource_local_to_scene = true
+shader = ExtResource("2_uvw4m")
+shader_parameter/width = 9
+shader_parameter/outline_color = Color(1, 1, 1, 1)
+shader_parameter/flickering_speed = 10.0
+shader_parameter/minimal_flickering_alpha = 0.5000000074506
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_vffjk"]
+radius = 150.0
+
+[node name="WeaponBase" type="Node2D"]
+script = ExtResource("1_v4xn6")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+z_index = 1
+material = SubResource("ShaderMaterial_omet7")
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("3_omet7")
+
+[node name="RangeArea" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RangeArea"]
+unique_name_in_owner = true
+shape = SubResource("CircleShape2D_vffjk")
+
+[node name="CooldownTimer" type="Timer" parent="."]
+one_shot = true
+
+[node name="WeaponBehavior" type="Node2D" parent="."]
+
+[connection signal="area_entered" from="RangeArea" to="." method="_on_range_area_area_entered"]
+[connection signal="area_exited" from="RangeArea" to="." method="_on_range_area_area_exited"]

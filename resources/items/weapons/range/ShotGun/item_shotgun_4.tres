@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemWeapon" load_steps=5 format=3 uid="uid://d3jsvaoxy78cv"]
+
+[ext_resource type="Texture2D" uid="uid://dx2oqsohwycoa" path="res://assets/sprites/Weapons/Icons/weapon_shotgun_icon.png" id="1_3g007"]
+[ext_resource type="PackedScene" uid="uid://iyvgoc40wj7l" path="res://scenes/weapons/range/weapon_shot_gun.tscn" id="2_h6qdl"]
+[ext_resource type="Script" uid="uid://dt7tu5wgsfk5f" path="res://resources/items/weapons/item_weapon.gd" id="3_svkxj"]
+[ext_resource type="Resource" uid="uid://e6sjrdsdgmml" path="res://resources/items/weapons/range/ShotGun/stats_shotgun_4.tres" id="4_h6qdl"]
+
+[resource]
+script = ExtResource("3_svkxj")
+type = 1
+scene = ExtResource("2_h6qdl")
+stats = ExtResource("4_h6qdl")
+item_name = "ShotGun IV"
+item_icon = ExtResource("1_3g007")
+item_tier = 3
+metadata/_custom_type_script = "uid://dt7tu5wgsfk5f"

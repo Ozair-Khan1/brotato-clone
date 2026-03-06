@@ -1,0 +1,90 @@
+[gd_scene load_steps=3 format=3 uid="uid://dqmhodhb08q43"]
+
+[ext_resource type="PackedScene" uid="uid://c5r1dsqapyrdq" path="res://scenes/ui/custom_button/custom_button.tscn" id="1_kgchh"]
+[ext_resource type="StyleBox" uid="uid://b7iw4gfl1li76" path="res://card styles/common_style.tres" id="1_rbnsh"]
+
+[node name="PauseMenu" type="Panel"]
+custom_minimum_size = Vector2(400, 450)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = ExtResource("1_rbnsh")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Control" type="Control" parent="MarginContainer"]
+layout_mode = 2
+
+[node name="NewGameButton" parent="MarginContainer/Control" instance=ExtResource("1_kgchh")]
+custom_minimum_size = Vector2(400, 80)
+layout_mode = 0
+anchors_preset = 0
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = 800.0
+offset_top = 300.0
+offset_right = 1200.0
+offset_bottom = 380.0
+grow_horizontal = 1
+grow_vertical = 1
+text = "NEW GAME
+"
+
+[node name="ResumeButton" parent="MarginContainer/Control" instance=ExtResource("1_kgchh")]
+custom_minimum_size = Vector2(400, 80)
+layout_mode = 0
+anchors_preset = 0
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = 800.0
+offset_top = 300.0
+offset_right = 1200.0
+offset_bottom = 380.0
+grow_horizontal = 1
+grow_vertical = 1
+text = "resume
+"
+
+[node name="SelectButton" parent="MarginContainer/Control" instance=ExtResource("1_kgchh")]
+custom_minimum_size = Vector2(400, 80)
+layout_mode = 0
+anchors_preset = 0
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = 800.0
+offset_top = 500.0
+offset_right = 1200.0
+offset_bottom = 580.0
+grow_horizontal = 1
+grow_vertical = 1
+
+[node name="QuitButton" parent="MarginContainer/Control" instance=ExtResource("1_kgchh")]
+custom_minimum_size = Vector2(400, 80)
+layout_mode = 0
+anchors_preset = 0
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = 800.0
+offset_top = 700.0
+offset_right = 1200.0
+offset_bottom = 780.0
+grow_horizontal = 1
+grow_vertical = 1
+text = "quit
+"

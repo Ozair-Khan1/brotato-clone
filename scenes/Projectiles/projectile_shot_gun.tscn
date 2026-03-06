@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3 uid="uid://ddeqh2jfb1qg5"]
+
+[ext_resource type="PackedScene" uid="uid://drklmygn6o7tn" path="res://scenes/Projectiles/projectile_pistol.tscn" id="1_378yv"]
+[ext_resource type="Texture2D" uid="uid://cmr4xxqrthts7" path="res://assets/sprites/Projectiles/Projectile_1.png" id="2_uf1yw"]
+
+[node name="ProjectileShotGun" instance=ExtResource("1_378yv")]
+
+[node name="Sprite2D" parent="." index="0"]
+texture = ExtResource("2_uf1yw")

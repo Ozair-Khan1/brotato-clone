@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemUpgrade" load_steps=3 format=3 uid="uid://djm3w32b2c422"]
+
+[ext_resource type="Texture2D" uid="uid://dyvhlxy2ogrl5" path="res://assets/sprites/Upgrades/9.png" id="1_wehme"]
+[ext_resource type="Script" uid="uid://0kfyb4qfa66q" path="res://resources/items/upgrades/item_upgrade.gd" id="2_1spaf"]
+
+[resource]
+script = ExtResource("2_1spaf")
+value = 2.0
+description = "+2"
+stat_id = "damage"
+item_name = "Damage"
+item_icon = ExtResource("1_wehme")
+item_type = 1
+metadata/_custom_type_script = "uid://0kfyb4qfa66q"

@@ -1,0 +1,90 @@
+[gd_scene load_steps=7 format=3 uid="uid://c3i4l1kp6otib"]
+
+[ext_resource type="Texture2D" uid="uid://ov4fmsbglo55" path="res://assets/sprites/Map.png" id="1_71rs3"]
+[ext_resource type="Script" uid="uid://cus76gqolw8co" path="res://scenes/arena/game_end.gd" id="1_tqrak"]
+[ext_resource type="FontFile" uid="uid://kfh6ooeul77g" path="res://assets/font/Bake Soda.otf" id="2_s7s1j"]
+[ext_resource type="PackedScene" uid="uid://dqmhodhb08q43" path="res://scenes/ui/pause_menu/pause_menu.tscn" id="3_hr20t"]
+[ext_resource type="PackedScene" uid="uid://c5r1dsqapyrdq" path="res://scenes/ui/custom_button/custom_button.tscn" id="5_bjp3d"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_hr20t"]
+font = ExtResource("2_s7s1j")
+font_size = 50
+
+[node name="GameEnd" type="Node2D"]
+script = ExtResource("1_tqrak")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="Panel" type="Panel" parent="CanvasLayer"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/Panel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_71rs3")
+
+[node name="Label" type="Label" parent="CanvasLayer/Panel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -526.5
+offset_top = -30.208344
+offset_right = 526.5
+offset_bottom = 30.208313
+grow_horizontal = 2
+grow_vertical = 2
+text = "Thank You For Plating my small game "
+label_settings = SubResource("LabelSettings_hr20t")
+
+[node name="PauseMenu" parent="CanvasLayer/Panel" instance=ExtResource("3_hr20t")]
+visible = false
+layout_mode = 1
+
+[node name="NewGameButton" parent="CanvasLayer/Panel/PauseMenu/MarginContainer/Control" index="0"]
+visible = false
+
+[node name="ResumeButton" parent="CanvasLayer/Panel/PauseMenu/MarginContainer/Control" index="1"]
+offset_top = 380.0
+offset_bottom = 460.0
+text = "New Game
+"
+
+[node name="SelectButton" parent="CanvasLayer/Panel/PauseMenu/MarginContainer/Control" index="2"]
+visible = false
+
+[node name="QuitButton" parent="CanvasLayer/Panel/PauseMenu/MarginContainer/Control" index="3"]
+offset_top = 580.0
+offset_bottom = 660.0
+
+[node name="MenuBtn" parent="CanvasLayer/Panel" instance=ExtResource("5_bjp3d")]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 0.0
+offset_left = -172.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 58.0
+grow_horizontal = 0
+grow_vertical = 1
+text = "Menu
+"
+
+[connection signal="pressed" from="CanvasLayer/Panel/PauseMenu/MarginContainer/Control/ResumeButton" to="." method="_on_resume_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/Panel/PauseMenu/MarginContainer/Control/QuitButton" to="." method="_on_quit_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/Panel/MenuBtn" to="." method="_on_menu_btn_pressed"]
+
+[editable path="CanvasLayer/Panel/PauseMenu"]

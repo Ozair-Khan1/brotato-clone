@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ItemWeapon" load_steps=6 format=3 uid="uid://o8ty60n5x276"]
+
+[ext_resource type="Texture2D" uid="uid://dx2oqsohwycoa" path="res://assets/sprites/Weapons/Icons/weapon_shotgun_icon.png" id="1_rkpva"]
+[ext_resource type="PackedScene" uid="uid://iyvgoc40wj7l" path="res://scenes/weapons/range/weapon_shot_gun.tscn" id="2_64xxd"]
+[ext_resource type="Script" uid="uid://dt7tu5wgsfk5f" path="res://resources/items/weapons/item_weapon.gd" id="3_vjwlk"]
+[ext_resource type="Resource" uid="uid://vf4rgghbdpb4" path="res://resources/items/weapons/range/ShotGun/stats_shotgun_3.tres" id="4_64xxd"]
+[ext_resource type="Resource" uid="uid://d3jsvaoxy78cv" path="res://resources/items/weapons/range/ShotGun/item_shotgun_4.tres" id="5_vjwlk"]
+
+[resource]
+script = ExtResource("3_vjwlk")
+type = 1
+scene = ExtResource("2_64xxd")
+stats = ExtResource("4_64xxd")
+upgrade_to = ExtResource("5_vjwlk")
+item_name = "ShotGun III"
+item_icon = ExtResource("1_rkpva")
+item_tier = 2
+metadata/_custom_type_script = "uid://dt7tu5wgsfk5f"

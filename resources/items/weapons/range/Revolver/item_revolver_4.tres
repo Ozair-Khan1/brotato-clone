@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemWeapon" load_steps=5 format=3 uid="uid://dcqv20xmstmsx"]
+
+[ext_resource type="Texture2D" uid="uid://dmo5qwx6l6wdu" path="res://assets/sprites/Weapons/Icons/weapon_revolver_icon.png" id="1_2slur"]
+[ext_resource type="PackedScene" uid="uid://d2jebu2v7xkfj" path="res://scenes/weapons/range/weapon_revolver.tscn" id="2_k6vvj"]
+[ext_resource type="Script" uid="uid://dt7tu5wgsfk5f" path="res://resources/items/weapons/item_weapon.gd" id="3_ixco4"]
+[ext_resource type="Resource" uid="uid://daols5nh6yv4y" path="res://resources/items/weapons/range/Revolver/stats_revolver_4.tres" id="4_k6vvj"]
+
+[resource]
+script = ExtResource("3_ixco4")
+type = 1
+scene = ExtResource("2_k6vvj")
+stats = ExtResource("4_k6vvj")
+item_name = "Revolver IV"
+item_icon = ExtResource("1_2slur")
+item_tier = 3
+metadata/_custom_type_script = "uid://dt7tu5wgsfk5f"

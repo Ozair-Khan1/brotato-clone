@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ItemWeapon" load_steps=6 format=3 uid="uid://b8j306snxyjgk"]
+
+[ext_resource type="PackedScene" uid="uid://clnrskabvakml" path="res://scenes/weapons/range/weapon_laser.tscn" id="1_amvxg"]
+[ext_resource type="Texture2D" uid="uid://crs6paux78un0" path="res://assets/sprites/Weapons/Icons/weapon_laser_icon.png" id="1_nlm0d"]
+[ext_resource type="Script" uid="uid://dt7tu5wgsfk5f" path="res://resources/items/weapons/item_weapon.gd" id="1_yfnd7"]
+[ext_resource type="Resource" uid="uid://bwppt01qk5ud4" path="res://resources/items/weapons/range/Laser/stats_laser_3.tres" id="3_laoya"]
+[ext_resource type="Resource" uid="uid://b8gtwu02ip2u4" path="res://resources/items/weapons/range/Laser/item_laser_4.tres" id="4_laoya"]
+
+[resource]
+script = ExtResource("1_yfnd7")
+type = 1
+scene = ExtResource("1_amvxg")
+stats = ExtResource("3_laoya")
+upgrade_to = ExtResource("4_laoya")
+item_name = "Laser III"
+item_icon = ExtResource("1_nlm0d")
+item_tier = 2
+metadata/_custom_type_script = "uid://dt7tu5wgsfk5f"

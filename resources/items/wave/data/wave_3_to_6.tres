@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="WaveData" load_steps=8 format=3 uid="uid://bvnk5p421k8df"]
+
+[ext_resource type="Script" uid="uid://nfhcyowk5btq" path="res://resources/items/wave/wave_data.gd" id="1_2vgu1"]
+[ext_resource type="Script" uid="uid://b7ubxxsi1hsko" path="res://resources/items/wave/wave_unit_data.gd" id="2_jg1h2"]
+[ext_resource type="PackedScene" uid="uid://bjtqmtfqxufqq" path="res://scenes/unit/enemy/enemy_shooter.tscn" id="3_otqih"]
+[ext_resource type="PackedScene" uid="uid://klee8qrodifa" path="res://scenes/unit/enemy/enemy_chaser_fast.tscn" id="5_0mqfb"]
+
+[sub_resource type="Resource" id="Resource_vxj63"]
+script = ExtResource("2_jg1h2")
+unit_scene = ExtResource("3_otqih")
+weight = 6.0
+metadata/_custom_type_script = "uid://b7ubxxsi1hsko"
+
+[sub_resource type="Resource" id="Resource_58sdv"]
+script = ExtResource("2_jg1h2")
+unit_scene = ExtResource("3_otqih")
+weight = 3.0
+metadata/_custom_type_script = "uid://b7ubxxsi1hsko"
+
+[sub_resource type="Resource" id="Resource_m8q1u"]
+script = ExtResource("2_jg1h2")
+unit_scene = ExtResource("5_0mqfb")
+weight = 2.0
+metadata/_custom_type_script = "uid://b7ubxxsi1hsko"
+
+[resource]
+script = ExtResource("1_2vgu1")
+from = 3
+to = 6
+units = Array[ExtResource("2_jg1h2")]([SubResource("Resource_vxj63"), SubResource("Resource_58sdv"), SubResource("Resource_m8q1u")])
+spawn_type = 0
+fixed_spawn_time = 0.5
+min_spawn_time = 0.5
+max_spawn_time = 2.0
+metadata/_custom_type_script = "uid://nfhcyowk5btq"

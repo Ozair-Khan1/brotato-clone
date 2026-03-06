@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemUpgrade" load_steps=3 format=3 uid="uid://dq3mtbhfo8fvl"]
+
+[ext_resource type="Texture2D" uid="uid://513vy8yuf2c3" path="res://assets/sprites/Upgrades/6.png" id="1_wfrfv"]
+[ext_resource type="Script" uid="uid://0kfyb4qfa66q" path="res://resources/items/upgrades/item_upgrade.gd" id="2_puj0m"]
+
+[resource]
+script = ExtResource("2_puj0m")
+value = 4.0
+description = "+4"
+stat_id = "health"
+item_name = "Health"
+item_icon = ExtResource("1_wfrfv")
+item_tier = 1
+item_type = 1
+metadata/_custom_type_script = "uid://0kfyb4qfa66q"

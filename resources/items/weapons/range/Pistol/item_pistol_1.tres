@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ItemWeapon" load_steps=6 format=3 uid="uid://cq0d14w7x5yg6"]
+
+[ext_resource type="Texture2D" uid="uid://ctbl7s5o37g7v" path="res://assets/sprites/Weapons/Icons/weapon_pistol_icon.png" id="1_r1b46"]
+[ext_resource type="PackedScene" uid="uid://bt730omodn35n" path="res://scenes/weapons/range/weapon_pistol.tscn" id="2_mog1p"]
+[ext_resource type="Script" uid="uid://dt7tu5wgsfk5f" path="res://resources/items/weapons/item_weapon.gd" id="3_ge8jw"]
+[ext_resource type="Resource" uid="uid://ljobtgt7wiin" path="res://resources/items/weapons/range/Pistol/stats_pistol_1.tres" id="4_6mnnv"]
+[ext_resource type="Resource" uid="uid://5s6eb7kibt1i" path="res://resources/items/weapons/range/Pistol/item_pistol_2.tres" id="5_mcrqv"]
+
+[resource]
+script = ExtResource("3_ge8jw")
+type = 1
+scene = ExtResource("2_mog1p")
+stats = ExtResource("4_6mnnv")
+upgrade_to = ExtResource("5_mcrqv")
+item_name = "Pistol I"
+item_icon = ExtResource("1_r1b46")
+item_cost = 14
+metadata/_custom_type_script = "uid://dt7tu5wgsfk5f"

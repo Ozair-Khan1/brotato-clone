@@ -1,0 +1,7 @@
+res://scenes/arena/arena.tscn
+res://effects/flash.gdshader
+res://resources/items/wave/data/wave_3_to_6.tres
+res://resources/items/wave/data/wave_1_to_3.tres
+res://resources/items/wave/data/wave_6_to_10.tres
+res://shaders/outline.gdshader
+res://resources/items/wave/data/wave_10_to_20.tres

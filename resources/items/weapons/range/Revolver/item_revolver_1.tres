@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ItemWeapon" load_steps=6 format=3 uid="uid://b6ohhbjab36pm"]
+
+[ext_resource type="Texture2D" uid="uid://dmo5qwx6l6wdu" path="res://assets/sprites/Weapons/Icons/weapon_revolver_icon.png" id="1_0pxjb"]
+[ext_resource type="PackedScene" uid="uid://d2jebu2v7xkfj" path="res://scenes/weapons/range/weapon_revolver.tscn" id="1_lp2sq"]
+[ext_resource type="Script" uid="uid://dt7tu5wgsfk5f" path="res://resources/items/weapons/item_weapon.gd" id="1_yr1ry"]
+[ext_resource type="Resource" uid="uid://bkj5g6rp2btg6" path="res://resources/items/weapons/range/Revolver/stats_revolver_1.tres" id="4_254o4"]
+[ext_resource type="Resource" uid="uid://dg4poxc75mjq7" path="res://resources/items/weapons/range/Revolver/item_revolver_2.tres" id="5_dc3t0"]
+
+[resource]
+script = ExtResource("1_yr1ry")
+type = 1
+scene = ExtResource("1_lp2sq")
+stats = ExtResource("4_254o4")
+upgrade_to = ExtResource("5_dc3t0")
+item_name = "Revolver I"
+item_icon = ExtResource("1_0pxjb")
+metadata/_custom_type_script = "uid://dt7tu5wgsfk5f"

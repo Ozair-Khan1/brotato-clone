@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ItemWeapon" load_steps=6 format=3 uid="uid://c876j2jq8r38y"]
+
+[ext_resource type="Texture2D" uid="uid://5qsdr8kgiqe3" path="res://assets/sprites/Weapons/Icons/weapon_smg_icon.png" id="1_7arwx"]
+[ext_resource type="PackedScene" uid="uid://mirxhvwiwkej" path="res://scenes/weapons/range/weapon_smg.tscn" id="2_kwleb"]
+[ext_resource type="Script" uid="uid://dt7tu5wgsfk5f" path="res://resources/items/weapons/item_weapon.gd" id="3_nelj0"]
+[ext_resource type="Resource" uid="uid://bd3sxm7j5f5nf" path="res://resources/items/weapons/range/SMG/stats_smg_2.tres" id="4_kwleb"]
+[ext_resource type="Resource" uid="uid://c8by1giefh5de" path="res://resources/items/weapons/range/SMG/item_smg_3.tres" id="5_nelj0"]
+
+[resource]
+script = ExtResource("3_nelj0")
+type = 1
+scene = ExtResource("2_kwleb")
+stats = ExtResource("4_kwleb")
+upgrade_to = ExtResource("5_nelj0")
+item_name = "SMG II"
+item_icon = ExtResource("1_7arwx")
+item_tier = 1
+metadata/_custom_type_script = "uid://dt7tu5wgsfk5f"

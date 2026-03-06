@@ -1,0 +1,49 @@
+[gd_resource type="Resource" script_class="WaveData" load_steps=12 format=3 uid="uid://dhpwdwa6ogows"]
+
+[ext_resource type="Script" uid="uid://nfhcyowk5btq" path="res://resources/items/wave/wave_data.gd" id="1_jkrv4"]
+[ext_resource type="Script" uid="uid://b7ubxxsi1hsko" path="res://resources/items/wave/wave_unit_data.gd" id="2_n25d7"]
+[ext_resource type="PackedScene" uid="uid://bjtqmtfqxufqq" path="res://scenes/unit/enemy/enemy_shooter.tscn" id="3_t7q0y"]
+[ext_resource type="PackedScene" uid="uid://klee8qrodifa" path="res://scenes/unit/enemy/enemy_chaser_fast.tscn" id="4_h256m"]
+[ext_resource type="PackedScene" uid="uid://bxj0vsoce8j40" path="res://scenes/unit/enemy/enemy_chaser_mid.tscn" id="5_rlnjm"]
+[ext_resource type="PackedScene" uid="uid://bmly4taxkg73t" path="res://scenes/unit/enemy/enemy_charger.tscn" id="6_n25d7"]
+
+[sub_resource type="Resource" id="Resource_vxj63"]
+script = ExtResource("2_n25d7")
+unit_scene = ExtResource("3_t7q0y")
+weight = 6.0
+metadata/_custom_type_script = "uid://b7ubxxsi1hsko"
+
+[sub_resource type="Resource" id="Resource_58sdv"]
+script = ExtResource("2_n25d7")
+unit_scene = ExtResource("5_rlnjm")
+weight = 4.0
+metadata/_custom_type_script = "uid://b7ubxxsi1hsko"
+
+[sub_resource type="Resource" id="Resource_m8q1u"]
+script = ExtResource("2_n25d7")
+unit_scene = ExtResource("4_h256m")
+weight = 3.0
+metadata/_custom_type_script = "uid://b7ubxxsi1hsko"
+
+[sub_resource type="Resource" id="Resource_2yf01"]
+script = ExtResource("2_n25d7")
+unit_scene = ExtResource("6_n25d7")
+weight = 2.0
+metadata/_custom_type_script = "uid://b7ubxxsi1hsko"
+
+[sub_resource type="Resource" id="Resource_n25d7"]
+script = ExtResource("2_n25d7")
+unit_scene = ExtResource("6_n25d7")
+weight = 1.0
+metadata/_custom_type_script = "uid://b7ubxxsi1hsko"
+
+[resource]
+script = ExtResource("1_jkrv4")
+from = 6
+to = 10
+wave_time = 15.0
+units = Array[ExtResource("2_n25d7")]([SubResource("Resource_vxj63"), SubResource("Resource_58sdv"), SubResource("Resource_m8q1u"), SubResource("Resource_2yf01"), SubResource("Resource_n25d7")])
+spawn_type = 0
+fixed_spawn_time = 0.2
+min_spawn_time = 0.2
+metadata/_custom_type_script = "uid://nfhcyowk5btq"

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemUpgrade" load_steps=3 format=3 uid="uid://dw0lf86twikfy"]
+
+[ext_resource type="Texture2D" uid="uid://dac1qxk0rktmg" path="res://assets/sprites/Upgrades/11.png" id="1_u2r8l"]
+[ext_resource type="Script" uid="uid://0kfyb4qfa66q" path="res://resources/items/upgrades/item_upgrade.gd" id="2_7820l"]
+
+[resource]
+script = ExtResource("2_7820l")
+value = 9.0
+description = "+9"
+stat_id = "speed"
+item_name = "Speed"
+item_icon = ExtResource("1_u2r8l")
+item_tier = 1
+item_type = 1
+metadata/_custom_type_script = "uid://0kfyb4qfa66q"

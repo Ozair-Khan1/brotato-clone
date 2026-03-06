@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="WeaponStats" load_steps=3 format=3 uid="uid://bkj5g6rp2btg6"]
+
+[ext_resource type="Script" uid="uid://7nww4cvtvv64" path="res://resources/items/weapons/weapon_stats.gd" id="1_fh3q3"]
+[ext_resource type="PackedScene" uid="uid://p3d8aj2wrli5" path="res://scenes/Projectiles/projectile_revolver.tscn" id="1_lwfje"]
+
+[resource]
+script = ExtResource("1_fh3q3")
+damage = 10.0
+accuracy = 0.7
+cooldown = 1.5
+crit_damage = 2.5
+max_range = 350.0
+knockback = 2.0
+life_steal = 0.05
+recoil_duration = 0.15000000000000002
+back_duration = 0.18
+projectile_scene = ExtResource("1_lwfje")
+projectile_speed = 1800.0
+metadata/_custom_type_script = "uid://7nww4cvtvv64"

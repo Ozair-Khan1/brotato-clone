@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="WeaponStats" load_steps=2 format=3 uid="uid://bsofskutm4xkh"]
+
+[ext_resource type="Script" uid="uid://7nww4cvtvv64" path="res://resources/items/weapons/weapon_stats.gd" id="1_qme6d"]
+
+[resource]
+script = ExtResource("1_qme6d")
+accuracy = 0.8
+knockback = 1.5
+projectile_speed = 1500.0

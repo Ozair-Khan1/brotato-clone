@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="WeaponStats" load_steps=3 format=3 uid="uid://bv5clomh7l7kg"]
+
+[ext_resource type="PackedScene" uid="uid://drklmygn6o7tn" path="res://scenes/Projectiles/projectile_pistol.tscn" id="1_fgyg4"]
+[ext_resource type="Script" uid="uid://7nww4cvtvv64" path="res://resources/items/weapons/weapon_stats.gd" id="2_7o65j"]
+
+[resource]
+script = ExtResource("2_7o65j")
+damage = 30.0
+cooldown = 0.7
+crit_chance = 0.15
+max_range = 380.0
+projectile_scene = ExtResource("1_fgyg4")
+metadata/_custom_type_script = "uid://7nww4cvtvv64"

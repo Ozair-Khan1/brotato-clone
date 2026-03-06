@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="WeaponStats" load_steps=3 format=3 uid="uid://e6sjrdsdgmml"]
+
+[ext_resource type="Script" uid="uid://7nww4cvtvv64" path="res://resources/items/weapons/weapon_stats.gd" id="1_1q4h5"]
+[ext_resource type="PackedScene" uid="uid://ddeqh2jfb1qg5" path="res://scenes/Projectiles/projectile_shot_gun.tscn" id="1_ta2qk"]
+
+[resource]
+script = ExtResource("1_1q4h5")
+damage = 48.0
+accuracy = 0.85
+cooldown = 0.9
+crit_chance = 0.11
+crit_damage = 2.0
+max_range = 350.0
+knockback = 3.0
+life_steal = 0.05
+recoil = 35.0
+recoil_duration = 0.2
+projectile_scene = ExtResource("1_ta2qk")
+projectile_speed = 1800.0
+metadata/_custom_type_script = "uid://7nww4cvtvv64"

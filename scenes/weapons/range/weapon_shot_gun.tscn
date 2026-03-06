@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://iyvgoc40wj7l"]
+
+[ext_resource type="PackedScene" uid="uid://bt730omodn35n" path="res://scenes/weapons/range/weapon_pistol.tscn" id="1_lsn8g"]
+[ext_resource type="Texture2D" uid="uid://c7cwrud8hbq0b" path="res://assets/sprites/Weapons/Range/WeaponShotgun.png" id="2_i2rrq"]
+
+[node name="WeaponShotGun" instance=ExtResource("1_lsn8g")]
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(18, 0)
+texture = ExtResource("2_i2rrq")
+
+[node name="Muzzle" parent="Sprite2D" index="0"]
+position = Vector2(90, -16)

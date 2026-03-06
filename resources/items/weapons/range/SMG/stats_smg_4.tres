@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="WeaponStats" load_steps=3 format=3 uid="uid://cpkroajxf0ah8"]
+
+[ext_resource type="Script" uid="uid://7nww4cvtvv64" path="res://resources/items/weapons/weapon_stats.gd" id="1_glpru"]
+[ext_resource type="PackedScene" uid="uid://jdxxn1b6fius" path="res://scenes/Projectiles/projectile_smg.tscn" id="1_o26kn"]
+
+[resource]
+script = ExtResource("1_glpru")
+damage = 20.0
+accuracy = 0.8
+cooldown = 0.5
+crit_chance = 0.2
+crit_damage = 2.2
+max_range = 360.0
+knockback = 0.8
+attack_duration = 0.15000000000000002
+back_duration = 0.1
+projectile_scene = ExtResource("1_o26kn")
+projectile_speed = 1850.0
+metadata/_custom_type_script = "uid://7nww4cvtvv64"

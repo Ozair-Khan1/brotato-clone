@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://d3u16a5hfs0pl"]
+
+[ext_resource type="PackedScene" uid="uid://drklmygn6o7tn" path="res://scenes/Projectiles/projectile_pistol.tscn" id="1_lt5dv"]
+[ext_resource type="Texture2D" uid="uid://3c2kwaw7powj" path="res://assets/sprites/Projectiles/Projectile_3.png" id="2_tm438"]
+
+[node name="ProjectileLaser" node_paths=PackedStringArray("hitbox") instance=ExtResource("1_lt5dv")]
+hitbox = NodePath("HitboxComponent")
+
+[node name="Sprite2D" parent="." index="0"]
+texture = ExtResource("2_tm438")

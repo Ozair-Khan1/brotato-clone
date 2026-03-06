@@ -1,0 +1,243 @@
+[gd_scene load_steps=80 format=3 uid="uid://bjhraywhhpn3h"]
+
+[ext_resource type="Texture2D" uid="uid://cy4xfx762bxgb" path="res://assets/sprites/BG.png" id="1_5tue2"]
+[ext_resource type="Script" uid="uid://fylssyuoxjey" path="res://scenes/arena/arena.gd" id="1_asdgj"]
+[ext_resource type="Texture2D" uid="uid://ov4fmsbglo55" path="res://assets/sprites/Map.png" id="2_aj7ud"]
+[ext_resource type="Script" uid="uid://xik4iqa2n4lo" path="res://scenes/arena/camera_2d.gd" id="4_aj7ud"]
+[ext_resource type="Script" uid="uid://cpxpmw4f76v5w" path="res://scenes/arena/spawner.gd" id="7_u52cf"]
+[ext_resource type="Script" uid="uid://nfhcyowk5btq" path="res://resources/items/wave/wave_data.gd" id="8_6w4xk"]
+[ext_resource type="Resource" uid="uid://bvnk5p421k8df" path="res://resources/items/wave/data/wave_3_to_6.tres" id="8_rlwkl"]
+[ext_resource type="Script" uid="uid://dslkq61ggb3ft" path="res://resources/units/unit_stats.gd" id="8_rvsgk"]
+[ext_resource type="Resource" uid="uid://cqn31xvaxk165" path="res://resources/items/wave/data/wave_1_to_3.tres" id="9_2ml6w"]
+[ext_resource type="PackedScene" uid="uid://d88phqluv8gk" path="res://scenes/ui/upgrade_panel/upgrade_panel.tscn" id="9_6w4xk"]
+[ext_resource type="Resource" uid="uid://dhpwdwa6ogows" path="res://resources/items/wave/data/wave_6_to_10.tres" id="9_c233o"]
+[ext_resource type="Resource" uid="uid://cxvbykjlw4gle" path="res://resources/units/enemies/stats_enemy_charger.tres" id="9_dlje5"]
+[ext_resource type="PackedScene" uid="uid://ck8hfiuq31k2l" path="res://scenes/ui/shop_panel/shop_panel.tscn" id="10_2ml6w"]
+[ext_resource type="Resource" uid="uid://c0xc2v7f6j755" path="res://resources/items/wave/data/wave_10_to_20.tres" id="10_8m5b6"]
+[ext_resource type="Resource" uid="uid://c52c4qj5v27y1" path="res://resources/units/enemies/stats_enemy_chaser_fast.tres" id="10_rdx1w"]
+[ext_resource type="Resource" uid="uid://dpgg6c8kxhpvl" path="res://resources/units/enemies/stats_enemy_chaser_mid.tres" id="11_rlwkl"]
+[ext_resource type="PackedScene" uid="uid://yaqp467r4aub" path="res://scenes/ui/coins_bag/coins_bag.tscn" id="11_xgbxb"]
+[ext_resource type="Resource" uid="uid://bot26fxolfx55" path="res://resources/units/enemies/stats_enemy_chaser_slow.tres" id="12_c233o"]
+[ext_resource type="Resource" uid="uid://b1cpgsnisp755" path="res://resources/items/weapons/melee/axe/item_axe_1.tres" id="13_2fjps"]
+[ext_resource type="Resource" uid="uid://bh5b84v18vdto" path="res://resources/units/enemies/stats_enemy_shooter.tres" id="13_8m5b6"]
+[ext_resource type="Resource" uid="uid://dj35ttd1h22pk" path="res://resources/items/weapons/melee/axe/item_axe_2.tres" id="14_v2rwt"]
+[ext_resource type="Resource" uid="uid://c85shojk0wvxn" path="res://resources/items/weapons/melee/axe/item_axe_3.tres" id="15_8rss1"]
+[ext_resource type="Resource" uid="uid://x0okk6a5i7bx" path="res://resources/items/weapons/melee/axe/item_axe_4.tres" id="16_h4q77"]
+[ext_resource type="Resource" uid="uid://ce3e0y3uiyw7k" path="res://resources/items/weapons/melee/chainsaw/item_chainsaw_1.tres" id="17_0b3j3"]
+[ext_resource type="Resource" uid="uid://yumnpvvwlvyp" path="res://resources/items/weapons/melee/chainsaw/item_chainsaw_2.tres" id="18_ari34"]
+[ext_resource type="Resource" uid="uid://djro7tbha4ha1" path="res://resources/items/weapons/melee/chainsaw/item_chainsaw_3.tres" id="19_rvsgk"]
+[ext_resource type="Script" uid="uid://b4nfc1us3wfgc" path="res://resources/items/item_base.gd" id="20_8m5b6"]
+[ext_resource type="Resource" uid="uid://1ihgjcuo7q61" path="res://resources/items/weapons/melee/chainsaw/item_chainsaw_4.tres" id="20_dlje5"]
+[ext_resource type="Resource" uid="uid://ubr7hbifp57w" path="res://resources/items/weapons/melee/mace/item_mace_1.tres" id="21_rdx1w"]
+[ext_resource type="Resource" uid="uid://dvsx0kgq0vfrp" path="res://resources/items/weapons/melee/mace/item_mace_2.tres" id="22_rlwkl"]
+[ext_resource type="Resource" uid="uid://dtge4tsjyew7h" path="res://resources/items/weapons/melee/mace/item_mace_3.tres" id="23_c233o"]
+[ext_resource type="Resource" uid="uid://b8741trkl3jlg" path="res://resources/items/weapons/melee/mace/item_mace_4.tres" id="24_8m5b6"]
+[ext_resource type="Resource" uid="uid://bxpumvy00babu" path="res://resources/items/weapons/melee/punch/item_punch_1.tres" id="25_uh2xj"]
+[ext_resource type="Resource" uid="uid://dl4cgyivj3yuq" path="res://resources/items/weapons/melee/punch/item_punch_2.tres" id="26_a6q8v"]
+[ext_resource type="Resource" uid="uid://cjr7k0psdstrs" path="res://resources/items/weapons/melee/punch/item_punch_3.tres" id="27_3erww"]
+[ext_resource type="Resource" uid="uid://4ctbgdwm7x4r" path="res://resources/items/weapons/melee/punch/item_punch_4.tres" id="28_raiaf"]
+[ext_resource type="Resource" uid="uid://cgdk4a1vfyo2j" path="res://resources/items/weapons/melee/sword/item_sword_1.tres" id="29_i5wjf"]
+[ext_resource type="Resource" uid="uid://bl7l436507rhc" path="res://resources/items/weapons/melee/sword/item_sword_2.tres" id="30_suft4"]
+[ext_resource type="Resource" uid="uid://cyi2qgn0vlcgf" path="res://resources/items/weapons/melee/sword/item_sword_3.tres" id="31_ypop5"]
+[ext_resource type="Resource" uid="uid://b85qprq26ktyj" path="res://resources/items/weapons/melee/sword/item_sword_4.tres" id="32_bt16s"]
+[ext_resource type="Resource" uid="uid://cgerr5oqpjun7" path="res://resources/items/weapons/melee/wand/item_wand_1.tres" id="33_qdbrs"]
+[ext_resource type="Resource" uid="uid://bh7apo54perj8" path="res://resources/items/weapons/melee/wand/item_wand_2.tres" id="34_uwy3e"]
+[ext_resource type="Resource" uid="uid://bg6nxpwp5en2" path="res://resources/items/weapons/melee/wand/item_wand_3.tres" id="35_n2cp3"]
+[ext_resource type="Resource" uid="uid://cm11o7kf16urw" path="res://resources/items/weapons/melee/wand/item_wand_4.tres" id="36_6tjis"]
+[ext_resource type="Resource" uid="uid://bwsoiy0ad0by5" path="res://resources/items/weapons/range/Laser/item_laser_1.tres" id="37_2v46x"]
+[ext_resource type="Resource" uid="uid://vyfw36vdebye" path="res://resources/items/weapons/range/Laser/item_laser_2.tres" id="38_4r0i2"]
+[ext_resource type="Resource" uid="uid://b8j306snxyjgk" path="res://resources/items/weapons/range/Laser/item_laser_3.tres" id="39_6kcra"]
+[ext_resource type="Resource" uid="uid://b8gtwu02ip2u4" path="res://resources/items/weapons/range/Laser/item_laser_4.tres" id="40_sr54x"]
+[ext_resource type="Resource" uid="uid://cq0d14w7x5yg6" path="res://resources/items/weapons/range/Pistol/item_pistol_1.tres" id="41_7mqte"]
+[ext_resource type="Resource" uid="uid://5s6eb7kibt1i" path="res://resources/items/weapons/range/Pistol/item_pistol_2.tres" id="42_qn0w1"]
+[ext_resource type="Resource" uid="uid://b3lt7ovu4ff3x" path="res://resources/items/weapons/range/Pistol/item_pistol_3.tres" id="43_3s26p"]
+[ext_resource type="Resource" uid="uid://berheilauwuky" path="res://resources/items/weapons/range/Pistol/item_pistol_4.tres" id="44_hxwo4"]
+[ext_resource type="Resource" uid="uid://b6ohhbjab36pm" path="res://resources/items/weapons/range/Revolver/item_revolver_1.tres" id="45_doi8w"]
+[ext_resource type="Resource" uid="uid://dg4poxc75mjq7" path="res://resources/items/weapons/range/Revolver/item_revolver_2.tres" id="46_r2piv"]
+[ext_resource type="Resource" uid="uid://dyuflae04ygx0" path="res://resources/items/weapons/range/Revolver/item_revolver_3.tres" id="47_cpv0d"]
+[ext_resource type="Resource" uid="uid://dcqv20xmstmsx" path="res://resources/items/weapons/range/Revolver/item_revolver_4.tres" id="48_q8pmp"]
+[ext_resource type="Resource" uid="uid://ixim8jk7rbv8" path="res://resources/items/weapons/range/ShotGun/item_shotgun_1.tres" id="49_vt5tt"]
+[ext_resource type="Resource" uid="uid://basw2ji15suhg" path="res://resources/items/weapons/range/ShotGun/item_shotgun_2.tres" id="50_nmd8y"]
+[ext_resource type="Resource" uid="uid://o8ty60n5x276" path="res://resources/items/weapons/range/ShotGun/item_shotgun_3.tres" id="51_7r13w"]
+[ext_resource type="Resource" uid="uid://d3jsvaoxy78cv" path="res://resources/items/weapons/range/ShotGun/item_shotgun_4.tres" id="52_n43t1"]
+[ext_resource type="Resource" uid="uid://c1w8rks80hnl5" path="res://resources/items/weapons/range/SMG/item_smg_1.tres" id="53_kos1b"]
+[ext_resource type="Resource" uid="uid://c876j2jq8r38y" path="res://resources/items/weapons/range/SMG/item_smg_2.tres" id="54_0537p"]
+[ext_resource type="Resource" uid="uid://c8by1giefh5de" path="res://resources/items/weapons/range/SMG/item_smg_3.tres" id="55_nw05c"]
+[ext_resource type="Resource" uid="uid://djmmtge86f41e" path="res://resources/items/weapons/range/SMG/item_smg_4.tres" id="56_c61ch"]
+[ext_resource type="Resource" uid="uid://bok4y4te7dgi2" path="res://resources/items/passives/data/passive_cape.tres" id="57_ru1bd"]
+[ext_resource type="Resource" uid="uid://dtgnv74mg2c5d" path="res://resources/items/passives/data/passive_mighty_sword.tres" id="58_5bpgu"]
+[ext_resource type="Resource" uid="uid://bily2kyl454yn" path="res://resources/items/passives/data/passive_power_ball.tres" id="59_mc4vh"]
+[ext_resource type="PackedScene" uid="uid://b7wwr0rjcip8x" path="res://scenes/ui/selection_panel/selection_panel.tscn" id="60_7t3ed"]
+[ext_resource type="Resource" uid="uid://bucmp2pp44prs" path="res://resources/items/passives/data/passive_rage.tres" id="60_enf7e"]
+[ext_resource type="AudioStream" uid="uid://prc8bub0x4s1" path="res://assets/audio/Bg Music.mp3" id="61_2fjps"]
+[ext_resource type="PackedScene" uid="uid://c5r1dsqapyrdq" path="res://scenes/ui/custom_button/custom_button.tscn" id="70_c233o"]
+[ext_resource type="PackedScene" uid="uid://dqmhodhb08q43" path="res://scenes/ui/pause_menu/pause_menu.tscn" id="71_8m5b6"]
+[ext_resource type="PackedScene" uid="uid://dmr0fcamx7t56" path="res://addons/virtual_joystick/virtual_joystick_scene.tscn" id="72_uh2xj"]
+[ext_resource type="Texture2D" uid="uid://d3m2aqwl8u1qx" path="res://assets/sprites/Projectiles/Projectile_4.png" id="73_a6q8v"]
+[ext_resource type="Texture2D" uid="uid://cmr4xxqrthts7" path="res://assets/sprites/Projectiles/Projectile_1.png" id="74_3erww"]
+[ext_resource type="Texture2D" uid="uid://cny43c7t6vvox" path="res://assets/sprites/Projectiles/pressed_fire0.png" id="75_i5wjf"]
+[ext_resource type="Texture2D" uid="uid://c0g6n3ux0vc1t" path="res://assets/sprites/Projectiles/pressed_dash0.png" id="77_suft4"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_6w4xk"]
+font_size = 64
+
+[sub_resource type="LabelSettings" id="LabelSettings_2ml6w"]
+font_size = 64
+
+[node name="Arena" type="Node2D" groups=["arena"]]
+script = ExtResource("1_asdgj")
+normal_color = Color(1, 1, 1, 1)
+blocked_color = Color(1, 0.290196, 0.454902, 1)
+critical_color = Color(0.996078, 0.780392, 0.380392, 1)
+hp_color = Color(0, 0.627451, 0.482353, 1)
+
+[node name="BlackBG" type="Sprite2D" parent="."]
+scale = Vector2(2, 2)
+texture = ExtResource("1_5tue2")
+
+[node name="GrassBG" type="Sprite2D" parent="."]
+scale = Vector2(2, 2)
+texture = ExtResource("2_aj7ud")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+script = ExtResource("4_aj7ud")
+
+[node name="Spawner" type="Node2D" parent="."]
+script = ExtResource("7_u52cf")
+wave_data = Array[ExtResource("8_6w4xk")]([ExtResource("9_2ml6w"), ExtResource("8_rlwkl"), ExtResource("9_c233o"), ExtResource("10_8m5b6")])
+enemy_collection = Array[ExtResource("8_rvsgk")]([ExtResource("9_dlje5"), ExtResource("10_rdx1w"), ExtResource("11_rlwkl"), ExtResource("12_c233o"), ExtResource("13_8m5b6")])
+
+[node name="SpawnTimer" type="Timer" parent="Spawner"]
+one_shot = true
+
+[node name="WaveTimer" type="Timer" parent="Spawner"]
+one_shot = true
+
+[node name="GameUI" type="CanvasLayer" parent="."]
+
+[node name="CoinsBag" parent="GameUI" instance=ExtResource("11_xgbxb")]
+
+[node name="WaveLabel" type="Label" parent="GameUI"]
+unique_name_in_owner = true
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -110.0
+offset_top = 20.0
+offset_right = 110.0
+offset_bottom = 97.333336
+grow_horizontal = 2
+text = "Wave 1"
+label_settings = SubResource("LabelSettings_6w4xk")
+
+[node name="WaveTime" type="Label" parent="GameUI"]
+unique_name_in_owner = true
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -110.0
+offset_top = 100.0
+offset_right = 110.0
+offset_bottom = 177.33334
+grow_horizontal = 2
+text = "10
+"
+label_settings = SubResource("LabelSettings_2ml6w")
+horizontal_alignment = 1
+
+[node name="UpgradePanel" parent="GameUI" instance=ExtResource("9_6w4xk")]
+visible = false
+
+[node name="ShopPanel" parent="GameUI" instance=ExtResource("10_2ml6w")]
+visible = false
+shop_item = Array[ExtResource("20_8m5b6")]([ExtResource("13_2fjps"), ExtResource("14_v2rwt"), ExtResource("15_8rss1"), ExtResource("16_h4q77"), ExtResource("17_0b3j3"), ExtResource("18_ari34"), ExtResource("19_rvsgk"), ExtResource("20_dlje5"), ExtResource("21_rdx1w"), ExtResource("22_rlwkl"), ExtResource("23_c233o"), ExtResource("24_8m5b6"), ExtResource("25_uh2xj"), ExtResource("26_a6q8v"), ExtResource("27_3erww"), ExtResource("28_raiaf"), ExtResource("29_i5wjf"), ExtResource("30_suft4"), ExtResource("31_ypop5"), ExtResource("32_bt16s"), ExtResource("33_qdbrs"), ExtResource("34_uwy3e"), ExtResource("35_n2cp3"), ExtResource("36_6tjis"), ExtResource("37_2v46x"), ExtResource("38_4r0i2"), ExtResource("39_6kcra"), ExtResource("40_sr54x"), ExtResource("41_7mqte"), ExtResource("42_qn0w1"), ExtResource("43_3s26p"), ExtResource("44_hxwo4"), ExtResource("45_doi8w"), ExtResource("46_r2piv"), ExtResource("47_cpv0d"), ExtResource("48_q8pmp"), ExtResource("49_vt5tt"), ExtResource("50_nmd8y"), ExtResource("51_7r13w"), ExtResource("52_n43t1"), ExtResource("53_kos1b"), ExtResource("54_0537p"), ExtResource("55_nw05c"), ExtResource("56_c61ch"), ExtResource("57_ru1bd"), ExtResource("58_5bpgu"), ExtResource("59_mc4vh"), ExtResource("60_enf7e")])
+
+[node name="SelectionPanel" parent="GameUI" instance=ExtResource("60_7t3ed")]
+visible = false
+
+[node name="PauseMenu" parent="GameUI" instance=ExtResource("71_8m5b6")]
+visible = false
+
+[node name="MenuButton" parent="GameUI" instance=ExtResource("70_c233o")]
+visible = false
+anchors_preset = 1
+anchor_left = 1.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 0.0
+offset_left = -172.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 58.0
+grow_horizontal = 0
+grow_vertical = 1
+text = "Menu"
+
+[node name="MobileBtns" type="Control" parent="GameUI"]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -822.0
+offset_top = 349.0
+offset_right = -822.0
+offset_bottom = 349.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+
+[node name="Virtual Joystick" parent="GameUI/MobileBtns" instance=ExtResource("72_uh2xj")]
+layout_mode = 1
+offset_left = -133.0
+offset_top = -189.0
+offset_right = 167.0
+offset_bottom = 111.0
+scale = Vector2(1.2, 1.2)
+action_left = "move_left"
+action_right = "move_right"
+action_up = "move_up"
+action_down = "move_down"
+
+[node name="Shoot" type="TouchScreenButton" parent="GameUI/MobileBtns"]
+position = Vector2(1400, 55)
+rotation = -1.5707964
+scale = Vector2(1.4, 1.4)
+texture_normal = ExtResource("73_a6q8v")
+texture_pressed = ExtResource("75_i5wjf")
+action = "Shoot"
+
+[node name="Dash" type="TouchScreenButton" parent="GameUI/MobileBtns"]
+position = Vector2(1610, -75)
+scale = Vector2(1.4, 1.4)
+texture_normal = ExtResource("74_3erww")
+texture_pressed = ExtResource("77_suft4")
+action = "dash"
+
+[node name="BGMusic" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("61_2fjps")
+volume_db = -30.0
+autoplay = true
+bus = &"Music"
+
+[connection signal="Select_btn_pressed" from="Spawner" to="." method="_on_spawner_select_btn_pressed"]
+[connection signal="game_paused" from="Spawner" to="." method="_on_spawner_game_paused"]
+[connection signal="game_resumed" from="Spawner" to="." method="_on_spawner_game_resumed"]
+[connection signal="new_game" from="Spawner" to="." method="_on_spawner_new_game"]
+[connection signal="on_wave_completed" from="Spawner" to="." method="_on_spawner_on_wave_completed"]
+[connection signal="timeout" from="Spawner/SpawnTimer" to="Spawner" method="_on_spawn_timer_timeout"]
+[connection signal="timeout" from="Spawner/WaveTimer" to="Spawner" method="_on_wave_timer_timeout"]
+[connection signal="on_shop_next_wave" from="GameUI/ShopPanel" to="." method="_on_shop_panel_on_shop_next_wave"]
+[connection signal="on_selection_completed" from="GameUI/SelectionPanel" to="." method="_on_selection_panel_on_selection_completed"]
+[connection signal="pressed" from="GameUI/PauseMenu/MarginContainer/Control/NewGameButton" to="Spawner" method="_on_new_game_button_pressed"]
+[connection signal="mouse_entered" from="GameUI/PauseMenu/MarginContainer/Control/ResumeButton" to="Spawner" method="_on_resume_button_mouse_entered"]
+[connection signal="pressed" from="GameUI/PauseMenu/MarginContainer/Control/ResumeButton" to="Spawner" method="_on_resume_button_pressed"]
+[connection signal="mouse_entered" from="GameUI/PauseMenu/MarginContainer/Control/SelectButton" to="Spawner" method="_on_select_button_mouse_entered"]
+[connection signal="pressed" from="GameUI/PauseMenu/MarginContainer/Control/SelectButton" to="Spawner" method="_on_select_button_pressed"]
+[connection signal="mouse_entered" from="GameUI/PauseMenu/MarginContainer/Control/QuitButton" to="Spawner" method="_on_quit_button_mouse_entered"]
+[connection signal="pressed" from="GameUI/PauseMenu/MarginContainer/Control/QuitButton" to="Spawner" method="_on_quit_button_pressed"]
+[connection signal="mouse_entered" from="GameUI/MenuButton" to="Spawner" method="_on_menu_button_mouse_entered"]
+[connection signal="pressed" from="GameUI/MenuButton" to="Spawner" method="_on_menu_button_pressed"]
+
+[editable path="GameUI/PauseMenu"]

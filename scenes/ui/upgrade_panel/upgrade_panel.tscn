@@ -1,0 +1,110 @@
+[gd_scene load_steps=49 format=3 uid="uid://d88phqluv8gk"]
+
+[ext_resource type="PackedScene" uid="uid://b6bse8wisg38j" path="res://scenes/ui/stats_container/stats_container.tscn" id="1_6gbsu"]
+[ext_resource type="PackedScene" uid="uid://b0nwu1370004c" path="res://scenes/ui/upgrade_card/upgrade_card.tscn" id="1_52meh"]
+[ext_resource type="Script" uid="uid://bgylirnxaj6sb" path="res://scenes/ui/upgrade_panel/upgrade_panel.gd" id="1_l8hix"]
+[ext_resource type="Script" uid="uid://0kfyb4qfa66q" path="res://resources/items/upgrades/item_upgrade.gd" id="2_dm02s"]
+[ext_resource type="Resource" uid="uid://cr8w1bcam7o4c" path="res://resources/items/upgrades/data/damage/upgrade_damage_1.tres" id="4_aghkh"]
+[ext_resource type="Resource" uid="uid://bt2iovf2h5ibm" path="res://resources/items/upgrades/data/harvesting/upgrade_harvesting_1.tres" id="4_evmld"]
+[ext_resource type="Resource" uid="uid://djm3w32b2c422" path="res://resources/items/upgrades/data/damage/upgrade_damage_2.tres" id="4_uyb6r"]
+[ext_resource type="Resource" uid="uid://bebxhaygrnkjm" path="res://resources/items/upgrades/data/damage/upgrade_damage_3.tres" id="5_fhii8"]
+[ext_resource type="Resource" uid="uid://dskajggc54jrk" path="res://resources/items/upgrades/data/health/upgrade_health_1.tres" id="5_t2jfx"]
+[ext_resource type="Resource" uid="uid://uaasfxsg2dte" path="res://resources/items/upgrades/data/damage/upgrade_damage_5.tres" id="6_0tne3"]
+[ext_resource type="Resource" uid="uid://xgimcwb361f0" path="res://resources/items/upgrades/data/hp regen/upgrade_hp_regen_1.tres" id="6_cehub"]
+[ext_resource type="Resource" uid="uid://bvlaflw0p1u4w" path="res://resources/items/upgrades/data/life steal/upgrade_life_steal_1.tres" id="7_078e8"]
+[ext_resource type="Resource" uid="uid://bwlcq0m3d65sd" path="res://resources/items/upgrades/data/damage/upgrade_damage_7.tres" id="7_es6ie"]
+[ext_resource type="Resource" uid="uid://bqbnl6k85yj1e" path="res://resources/items/upgrades/data/luck/upgrade_luck_3.tres" id="8_jevkw"]
+[ext_resource type="Resource" uid="uid://b3cdr6rp215b7" path="res://resources/items/upgrades/data/damage/upgrade_damage_8.tres" id="8_oekas"]
+[ext_resource type="Resource" uid="uid://clqmm554ss31v" path="res://resources/items/upgrades/data/speed/upgrade_speed_5.tres" id="9_h4hr2"]
+[ext_resource type="Resource" uid="uid://dps55qecekrn7" path="res://resources/items/upgrades/data/harvesting/upgrade_harvesting_3.tres" id="10_k56t5"]
+[ext_resource type="Resource" uid="uid://c7ubwvkpvagqh" path="res://resources/items/upgrades/data/harvesting/upgrade_harvesting_4.tres" id="11_l4p84"]
+[ext_resource type="Resource" uid="uid://vlg5dc1do2us" path="res://resources/items/upgrades/data/harvesting/upgrade_harvesting_6.tres" id="12_625vb"]
+[ext_resource type="Resource" uid="uid://ctmo1bjmsk8ao" path="res://resources/items/upgrades/data/harvesting/upgrade_harvesting_7.tres" id="13_rm2kw"]
+[ext_resource type="Resource" uid="uid://du2kioq0ytup4" path="res://resources/items/upgrades/data/harvesting/upgrade_harvesting_9.tres" id="14_kbsgn"]
+[ext_resource type="Resource" uid="uid://bqp6d43buf0wr" path="res://resources/items/upgrades/data/health/upgrade_health_2.tres" id="16_a1b4m"]
+[ext_resource type="Resource" uid="uid://dq3mtbhfo8fvl" path="res://resources/items/upgrades/data/health/upgrade_health_4.tres" id="17_5ewdg"]
+[ext_resource type="Resource" uid="uid://dqu28rkmi2624" path="res://resources/items/upgrades/data/health/upgrade_health_5.tres" id="18_u36xe"]
+[ext_resource type="Resource" uid="uid://bhn7vqoge7t4d" path="res://resources/items/upgrades/data/health/upgrade_health_6.tres" id="19_8rmpg"]
+[ext_resource type="Resource" uid="uid://dtbk7vmm64gfc" path="res://resources/items/upgrades/data/health/upgrade_health_8.tres" id="20_vmsa8"]
+[ext_resource type="Resource" uid="uid://brawbpu1xmmpd" path="res://resources/items/upgrades/data/hp regen/upgrade_hp_regen_3.tres" id="22_bppm0"]
+[ext_resource type="Resource" uid="uid://dlyuamy3xm3rr" path="res://resources/items/upgrades/data/hp regen/upgrade_hp_regen_4.tres" id="23_lo8g7"]
+[ext_resource type="Resource" uid="uid://b2sek3v1iygnh" path="res://resources/items/upgrades/data/hp regen/upgrade_hp_regen_5.tres" id="24_mpu6n"]
+[ext_resource type="Resource" uid="uid://b8tngus7udit1" path="res://resources/items/upgrades/data/hp regen/upgrade_hp_regen_7.tres" id="25_0na6y"]
+[ext_resource type="Resource" uid="uid://calvitmkbvbo5" path="res://resources/items/upgrades/data/hp regen/upgrade_hp_regen_8.tres" id="26_nipon"]
+[ext_resource type="Resource" uid="uid://djur1iep00dam" path="res://resources/items/upgrades/data/life steal/upgrade_life_steal_2.tres" id="28_5j17u"]
+[ext_resource type="Resource" uid="uid://e0ub6awih1j3" path="res://resources/items/upgrades/data/life steal/upgrade_life_steal_4.tres" id="29_0vvts"]
+[ext_resource type="Resource" uid="uid://slwqkioghhb1" path="res://resources/items/upgrades/data/life steal/upgrade_life_steal_6.tres" id="30_bir3b"]
+[ext_resource type="Resource" uid="uid://b8jxbfflae46b" path="res://resources/items/upgrades/data/life steal/upgrade_life_steal_8.tres" id="31_3eupe"]
+[ext_resource type="Resource" uid="uid://cfot8pcp3jnjo" path="res://resources/items/upgrades/data/life steal/upgrade_life_steal_10.tres" id="32_5000v"]
+[ext_resource type="Resource" uid="uid://v8e6rwdbo3il" path="res://resources/items/upgrades/data/luck/upgrade_luck_5.tres" id="34_u74v4"]
+[ext_resource type="Resource" uid="uid://chdv408bs4lqc" path="res://resources/items/upgrades/data/luck/upgrade_luck_7.tres" id="35_p6etl"]
+[ext_resource type="Resource" uid="uid://c6ot30h23aie4" path="res://resources/items/upgrades/data/luck/upgrade_luck_9.tres" id="36_1tim8"]
+[ext_resource type="Resource" uid="uid://g8ipew6uvm13" path="res://resources/items/upgrades/data/luck/upgrade_luck_11.tres" id="37_eakci"]
+[ext_resource type="Resource" uid="uid://do3semaru80js" path="res://resources/items/upgrades/data/luck/upgrade_luck_12.tres" id="38_l6ohj"]
+[ext_resource type="Resource" uid="uid://dli8bpbqldri2" path="res://resources/items/upgrades/data/speed/upgrade_speed_7.tres" id="40_agreq"]
+[ext_resource type="Resource" uid="uid://dw0lf86twikfy" path="res://resources/items/upgrades/data/speed/upgrade_speed_9.tres" id="41_7uwbt"]
+[ext_resource type="Resource" uid="uid://oq7vfplmivij" path="res://resources/items/upgrades/data/speed/upgrade_speed_10.tres" id="42_e51u4"]
+[ext_resource type="Resource" uid="uid://01aa0p7bqvir" path="res://resources/items/upgrades/data/speed/upgrade_speed_12.tres" id="43_g7n0k"]
+[ext_resource type="Resource" uid="uid://b1yechmf45nji" path="res://resources/items/upgrades/data/speed/upgrade_speed_14.tres" id="44_if5nx"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_uyb6r"]
+bg_color = Color(0.20392157, 0.20392157, 0.20392157, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_6gbsu"]
+font_size = 120
+
+[node name="UpgradePanel" type="Panel"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_uyb6r")
+script = ExtResource("1_l8hix")
+upgrade_list = Array[ExtResource("2_dm02s")]([ExtResource("4_aghkh"), ExtResource("4_uyb6r"), ExtResource("5_fhii8"), ExtResource("6_0tne3"), ExtResource("7_es6ie"), ExtResource("8_oekas"), ExtResource("4_evmld"), ExtResource("10_k56t5"), ExtResource("11_l4p84"), ExtResource("12_625vb"), ExtResource("13_rm2kw"), ExtResource("14_kbsgn"), ExtResource("5_t2jfx"), ExtResource("16_a1b4m"), ExtResource("17_5ewdg"), ExtResource("18_u36xe"), ExtResource("19_8rmpg"), ExtResource("20_vmsa8"), ExtResource("6_cehub"), ExtResource("22_bppm0"), ExtResource("23_lo8g7"), ExtResource("24_mpu6n"), ExtResource("25_0na6y"), ExtResource("26_nipon"), ExtResource("7_078e8"), ExtResource("28_5j17u"), ExtResource("29_0vvts"), ExtResource("30_bir3b"), ExtResource("31_3eupe"), ExtResource("32_5000v"), ExtResource("8_jevkw"), ExtResource("34_u74v4"), ExtResource("35_p6etl"), ExtResource("36_1tim8"), ExtResource("37_eakci"), ExtResource("38_l6ohj"), ExtResource("9_h4hr2"), ExtResource("40_agreq"), ExtResource("41_7uwbt"), ExtResource("42_e51u4"), ExtResource("43_g7n0k"), ExtResource("44_if5nx")])
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 64
+alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 64
+alignment = 1
+
+[node name="Label" type="Label" parent="MarginContainer/HBoxContainer/VBoxContainer"]
+layout_mode = 2
+text = "Wave COmpleted"
+label_settings = SubResource("LabelSettings_6gbsu")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/HBoxContainer/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="UpgradeCard" parent="MarginContainer/HBoxContainer/VBoxContainer/HBoxContainer" instance=ExtResource("1_52meh")]
+layout_mode = 2
+
+[node name="UpgradeCard2" parent="MarginContainer/HBoxContainer/VBoxContainer/HBoxContainer" instance=ExtResource("1_52meh")]
+layout_mode = 2
+
+[node name="UpgradeCard3" parent="MarginContainer/HBoxContainer/VBoxContainer/HBoxContainer" instance=ExtResource("1_52meh")]
+layout_mode = 2
+
+[node name="UpgradeCard4" parent="MarginContainer/HBoxContainer/VBoxContainer/HBoxContainer" instance=ExtResource("1_52meh")]
+layout_mode = 2
+
+[node name="StatsContainer" parent="MarginContainer/HBoxContainer" instance=ExtResource("1_6gbsu")]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4

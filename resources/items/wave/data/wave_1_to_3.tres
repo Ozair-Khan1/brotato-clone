@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="WaveData" load_steps=9 format=3 uid="uid://cqn31xvaxk165"]
+
+[ext_resource type="Script" uid="uid://nfhcyowk5btq" path="res://resources/items/wave/wave_data.gd" id="1_o6nau"]
+[ext_resource type="Script" uid="uid://b7ubxxsi1hsko" path="res://resources/items/wave/wave_unit_data.gd" id="2_hmrw6"]
+[ext_resource type="PackedScene" uid="uid://b4e7q33xixefa" path="res://scenes/unit/enemy/enemy_chaser_slow.tscn" id="3_hmrw6"]
+[ext_resource type="PackedScene" uid="uid://bxj0vsoce8j40" path="res://scenes/unit/enemy/enemy_chaser_mid.tscn" id="4_vxj63"]
+[ext_resource type="PackedScene" uid="uid://klee8qrodifa" path="res://scenes/unit/enemy/enemy_chaser_fast.tscn" id="5_b5lrw"]
+
+[sub_resource type="Resource" id="Resource_vxj63"]
+script = ExtResource("2_hmrw6")
+unit_scene = ExtResource("3_hmrw6")
+weight = 6.0
+metadata/_custom_type_script = "uid://b7ubxxsi1hsko"
+
+[sub_resource type="Resource" id="Resource_58sdv"]
+script = ExtResource("2_hmrw6")
+unit_scene = ExtResource("4_vxj63")
+weight = 3.0
+metadata/_custom_type_script = "uid://b7ubxxsi1hsko"
+
+[sub_resource type="Resource" id="Resource_m8q1u"]
+script = ExtResource("2_hmrw6")
+unit_scene = ExtResource("5_b5lrw")
+weight = 2.0
+metadata/_custom_type_script = "uid://b7ubxxsi1hsko"
+
+[resource]
+script = ExtResource("1_o6nau")
+from = 1
+to = 3
+units = Array[ExtResource("2_hmrw6")]([SubResource("Resource_vxj63"), SubResource("Resource_58sdv"), SubResource("Resource_m8q1u")])
+spawn_type = 0
+fixed_spawn_time = 0.5
+min_spawn_time = 0.5
+max_spawn_time = 2.0
+metadata/_custom_type_script = "uid://nfhcyowk5btq"
